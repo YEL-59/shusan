@@ -1,14 +1,16 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
-  content: ["./*.html"],
+  content: ["./src/**/*.{html,js,jsx,ts,tsx}"],
   theme: {
-    extend: {screens: {
-      'tablet': '768px', 
-    },  stroke: {
-      default: '#4d4d4d',
-      hover: '#fff',
-    },},
+    extend: {
+      screens: {
+        'tablet': '768px',
+      },
+      stroke: {
+        default: '#4d4d4d',
+        hover: '#fff',
+      },
+    },
   },
   plugins: [],
 }
-
